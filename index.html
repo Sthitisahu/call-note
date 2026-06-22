@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Call Note</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+
+  <div class="note-container">
+
+    <!-- Left Buttons -->
+    <div class="left-icons">
+      <button id="addForm">
+        <i class="ri-add-line"></i>
+      </button>
+
+      <button id="upArrow">
+        <i class="ri-arrow-up-line"></i>
+      </button>
+
+      <button id="downArrow">
+        <i class="ri-arrow-down-line"></i>
+      </button>
+    </div>
+
+    <!-- Cards Container -->
+    <div id="cardWrapper">
+      <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400"
+                alt="profile">
+
+            <h2>Rebecca</h2>
+
+            <div class="info">
+                <div class="label">
+                    <p>Home Town</p>
+                    <p>Purpose</p>
+                </div>
+
+                <div class="value">
+                    <p>Indore</p>
+                    <p>Quick Call for Appointment</p>
+                </div>
+            </div>
+
+            <div class="card-buttons">
+                <button class="call-btn">
+                    <i class="fa-solid fa-phone"></i> Call
+                </button>
+
+                <button class="msg-btn">
+                    Message
+                </button>
+            </div>
+
+        </div>
+    </div>
+    <!-- Right Color Dots -->
+    <div class="right-colors">
+      <span class="color pink"></span>
+      <span class="color green"></span>
+      <span class="color red"></span>
+      <span class="color cyan"></span>
+    </div>
+
+  </div>
+
+  <!-- Form Popup -->
+  <div class="overlay" id="overlay">
+
+    <div class="form-container">
+
+      <h2>New Call</h2>
+
+      <form id="callForm">
+        <div class="input-group">
+          <label>Image URL</label>
+          <input
+            type="url"
+            id="image"
+            placeholder="https://example.com/photo.jpg"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Full Name</label>
+          <input
+            type="text"
+            id="name"
+            placeholder="Enter full name"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Home Town</label>
+          <input
+            type="text"
+            id="town"
+            placeholder="Enter home town"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Purpose</label>
+          <input
+            type="text"
+            id="purpose"
+            placeholder="Quick call for appointment"
+            required
+          >
+        </div>
+
+        <div class="input-group">
+          <label>Category</label>
+
+          <div class="radio-group">
+
+            <label>
+              <input type="radio" name="priority" value="Emergency">
+              Emergency
+            </label>
+
+            <label>
+              <input type="radio" name="priority" value="Important">
+              Important
+            </label>
+
+            <label>
+              <input type="radio" name="priority" value="Urgent">
+              Urgent
+            </label>
+
+            <label>
+              <input type="radio" name="priority" value="No Rush">
+              No Rush
+            </label>
+
+          </div>
+        </div>
+
+        <button class="btn create-btn" type="submit">
+          Create Note
+        </button>
+
+        <button class="btn close-btn" type="button" id="closeForm">
+          <i class="ri-close-line"></i> Close
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
